@@ -5,7 +5,8 @@ Clean alternative to "RG-Adguard Files Project" scripts. Lightweight, open-sourc
 # Screenshots:
 <img width="677" height="343" alt="Screenshot" src="https://github.com/16CharactersOnly/RGDownloadTool/blob/main/Screenshots/Screenshot.png" />
 # How To Get UUID:
-![How to Get UUID](https://github.com/PwntrickSt4r/RGDownloadTool/blob/main/Screenshots/preview.gif)
+![How to Get UUID](Screenshots/preview.gif)
+
 ------------------------------
 Website: https://files.rg-adguard.net/
 
