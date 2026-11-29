@@ -65,8 +65,8 @@ exit /b 0
 
 :usage
 echo Usage:
-echo   %~nx0 -u ^<UUID^> Download multi files
-echo   %~nx0 -f ^<file^> Download single file
+echo   %~nx0 -u ^<UUID^> Download single file
+echo   %~nx0 -f ^<file^> Download multi file
 title 
 exit /b 1
 
