@@ -33,9 +33,10 @@ This password is not needed anymore, because since Version 1.1 batch file automa
 Why: This is the standard password used by RG-Adguard to protect original Microsoft archives from being flagged or deleted by hosting services.
 
 # Usage
-`Usage:
-  rgdownloadtool.cmd -u <UUID> Download single file
-  rgdownloadtool.cmd -f <file> Download multi files`
+Download single file
+`rgdownloadtool.cmd -u <UUID> `
+Download multi files
+`rgdownloadtool.cmd -f <file>`
 
 # Features
 Multi-Download - See filelist_example.txt
