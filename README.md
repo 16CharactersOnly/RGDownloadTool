@@ -4,6 +4,7 @@ Clean alternative to "RG-Adguard Files Project" scripts. Lightweight, open-sourc
 **❗Attention❗ Script might give a false errors while downloading a file. Errors comes from the RG-Adguard's server. Just ignore them and continue downloading.**
 # Screenshots:
 <img width="677" height="343" alt="Screenshot" src="https://github.com/16CharactersOnly/RGDownloadTool/blob/main/Screenshots/Screenshot.png" />
+
 # How To Get UUID:
 ![How to Get UUID](Screenshots/preview.gif)
 
