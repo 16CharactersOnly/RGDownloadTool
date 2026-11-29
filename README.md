@@ -34,8 +34,11 @@ Why: This is the standard password used by RG-Adguard to protect original Micros
 
 # Usage
 Download single file
+
 `rgdownloadtool.cmd -u <UUID> `
+
 Download multi files
+
 `rgdownloadtool.cmd -f <file>`
 
 # Features
